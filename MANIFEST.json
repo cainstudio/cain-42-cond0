@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "cond0",
+ "files": {
+  "cond0-snapshot.json": "0b648184ca098dbcaf8c39607dfc573e1e3371160a62a4d87e24834566409ed4",
+  "COND0_MEASUREMENT.json": "5ce7d975d90905f743ed6012874931c0fb0b1e851f7375117da0129e36f494a4",
+  "COND0_VERIFY.py": "9194be5301a00bcd815a78bb4ef8a43cc607ebc5434df0bd8611543eeb37e8bf"
+ },
+ "count": 3
+}
